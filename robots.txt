@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://2301nttuan.github.io/chill-era-studio-site/sitemap.xml
